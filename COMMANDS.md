@@ -15,3 +15,13 @@ docker logs <container-id>
 ```
 docker run <image-name>
 ```
+
+4. Stop a container - SIGTERM
+```
+docker stop <container-id>
+```
+
+5. Kill a container - SIGKILL
+```
+docker kill <container>
+```

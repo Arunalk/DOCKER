@@ -25,3 +25,15 @@ docker stop <container-id>
 ```
 docker kill <container>
 ```
+
+6. Connect to a container
+
+```
+docker exec -it <container-id> <command>
+```
+
+7. Shell access or terminal access for the container
+
+```
+docker exec -it <container-id> sh
+```

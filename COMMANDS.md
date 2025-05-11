@@ -37,3 +37,15 @@ docker exec -it <container-id> <command>
 ```
 docker exec -it <container-id> sh
 ```
+
+8. Build an Image
+
+```
+docker build .
+```
+
+9. Tagging an image
+
+```
+docker build -t <dockerusername/project:verison>
+```

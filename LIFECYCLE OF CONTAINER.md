@@ -47,3 +47,13 @@ Attaches the container's STDOUT/STDERR to your terminal so you can see output fr
 ## RESTARTING A CONTAINER
 
 **You cannot oveeride the default command once the process exists and you start the container again.**
+
+## REMOVING STOPPED CONATINER
+
+How to entirely delete them?
+
+```
+docker system prune
+```
+
+So that it removes the unwanted space in local which is still occupied by this stopped/unwanted container.
